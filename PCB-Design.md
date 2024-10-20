@@ -1,0 +1,1 @@
+In this page, I will detail some tips and tricks that I used on the PCB design, and some points to make sure to understand to ensure the maximal performance !
