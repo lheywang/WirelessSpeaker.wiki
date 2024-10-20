@@ -1,0 +1,1 @@
+In this part, let's dig a bit further on the active filter sections, designed to filter different parts of the audio spectrum and thus create our 3 ways !
