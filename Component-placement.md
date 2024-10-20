@@ -1,0 +1,1 @@
+Let's understand why do we place components in this layout, and not another one !
