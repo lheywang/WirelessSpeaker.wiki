@@ -1,0 +1,2 @@
+Let's change from the hardware to the software side. From now, we will talk about software integration.
+Small reminder : The hardware isn't very far away in a lot of case, thus make sure to have at least an idea on how the project has been designed.
