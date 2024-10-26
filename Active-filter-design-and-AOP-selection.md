@@ -5,7 +5,7 @@ This is also known as the crossover filters.
 
 ## Global architecture
 The audio filter architecture look like this : 
-[Filters](.data/Filters%20architecture.png)
+![Filters](.data/Filters%20architecture.png)
 
 On this picture, we can see differents blocks :
 - First, there are the inputs, which are right after the DAC. Theses are differential outputs. The chain will remain differential all along the chain, up to the amplifiers.
