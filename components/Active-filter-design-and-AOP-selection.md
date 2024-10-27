@@ -48,8 +48,8 @@ This architecture is respectfully an MFB (Multi FeedBack) active filters. This l
 **NOTE** : *In this situation, both of the Sallen-Key and MFB architecture would probably gave the same results since we're working at audio ranges. 
 
 You will find more informations on theses two excellent applications notes from Analog Devices : 
-![SallenKey](https://www.analog.com/media/en/training-seminars/tutorials/mt-222.pdf)
-![MFB](https://www.analog.com/media/en/training-seminars/tutorials/mt-220.pdf)
+[SallenKey](https://www.analog.com/media/en/training-seminars/tutorials/mt-222.pdf)
+[MFB](https://www.analog.com/media/en/training-seminars/tutorials/mt-220.pdf)
 
 We packed all of theses filters onto a single block on the PCB.
 
