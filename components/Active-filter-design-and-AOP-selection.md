@@ -6,7 +6,7 @@ This is also known as the crossover filters.
 ## Architecture of the filters !
 The architecture of filters on the board is complex, because we want the greatest signal linearity over frequency !
 
-[Filters](Filters.png)
+![Filters](Filters.png)
 
 The first thing we can see is the big number of filters !
 In fact, they're design to ensure the greatest audio response, not only to their work approximately...
