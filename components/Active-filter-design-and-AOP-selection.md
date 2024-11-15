@@ -92,7 +92,7 @@ QSPICE produced theses graphs :
 [[Plots.png]]
 
 There is three parts :
-- The group delau
+- The group delay
 - The cumulated response
 - The individual responses
 
@@ -112,5 +112,7 @@ Whats we can see is some excellents results :
     - There isn't a lot of data to extract here, it's more shown as references.
 
 As we seen, the filters design is pretty neat here, where we're reaching an high precision design without a lot of expensives components. For reference, this whole audio part is costing arround 20€ without channel amplifiers, which add by their own 30€ !
+
+And that's all of the active filter design for the speaker !
 
 
