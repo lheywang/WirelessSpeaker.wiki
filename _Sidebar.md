@@ -2,6 +2,8 @@
 
 - [**Home**](https://github.com/lheywang/WirelessSpeaker/wiki)
 
+- [**Installation**](https://github.com/lheywang/WirelessSpeaker/wiki/Installation)
+
 - [**Overall electronic architecture**](https://github.com/lheywang/WirelessSpeaker/wiki/Overall-electronic-architecture)
 
 - [**Criticial components selection**](https://github.com/lheywang/WirelessSpeaker/wiki/Criticial-components-selection)
