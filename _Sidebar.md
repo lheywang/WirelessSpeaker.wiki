@@ -16,6 +16,8 @@
   - [Component layout](https://github.com/lheywang/WirelessSpeaker/wiki/Component-placement)
 
 - [**Overall software architecture**](https://github.com/lheywang/WirelessSpeaker/wiki/Overall-software-architecture)
+  - [Make commands](https://github.com/lheywang/WirelessSpeaker/wiki/make)
+  - [Scripts](https://github.com/lheywang/WirelessSpeaker/wiki/scripts)
 
 - [**Critical code sections**](https://github.com/lheywang/WirelessSpeaker/wiki/Critical-code-sections)
   - [Device drivers](https://github.com/lheywang/WirelessSpeaker/wiki/Device-drivers)
