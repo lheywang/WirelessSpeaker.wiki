@@ -21,15 +21,11 @@ On the computer side, any PC is fine for the precompiled binary. If you wish to 
 For user who are using a precompiled binary, skip this paragraph.
 
 ### Tools installations
-On the main repo, under the scripts directory there is some shell scripts to install the tool suites.
-There is two install scripts, install and install-dev. The last one is aimed to developper who want to become active on the projects. Just run the install script for now.
+The whole project is compiled into a docker image, that is configured from a dockerfile. This enable us to ensure a precise versionning of the tools used.
 
 ### Compiling the software
-All of the software relies on makefile and any other automated build tools.
-Go on the root of the project, and type : make all. 
+All of the software relies on makefile, and behind the scene : CMake. run ```make all``` command, and the docker container charged to build the project will be invoked, and build the executable.
 
-This shall compile the whole project. It may take few seconds, depending on the speed of your PC and the number of cores.
-
-If no errors where triggered, you're done !
+Wait a few seconds, and you're done !
 
 ## Installation
